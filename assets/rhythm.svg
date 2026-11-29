@@ -46,11 +46,11 @@
     </rect>
     <rect x="194" y="76" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.41" dur="0.5s" begin="0.35s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.48" dur="0.5s" begin="0.35s" fill="freeze"/>
     </rect>
     <rect x="224" y="76" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.57" dur="0.5s" begin="0.36s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.60" dur="0.5s" begin="0.36s" fill="freeze"/>
     </rect>
     <rect x="254" y="76" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
@@ -66,7 +66,7 @@
     </rect>
     <rect x="344" y="76" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.27" dur="0.5s" begin="0.41s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.31" dur="0.5s" begin="0.41s" fill="freeze"/>
     </rect>
     <rect x="374" y="76" width="25" height="20" rx="3"
           fill="#161b22" opacity="0">
@@ -182,11 +182,11 @@
     </rect>
     <rect x="494" y="101" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.69" dur="0.5s" begin="0.52s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.65" dur="0.5s" begin="0.52s" fill="freeze"/>
     </rect>
     <rect x="524" y="101" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.48" dur="0.5s" begin="0.53s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.43" dur="0.5s" begin="0.53s" fill="freeze"/>
     </rect>
     <rect x="554" y="101" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
@@ -270,7 +270,7 @@
     </rect>
     <rect x="434" y="126" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.46" dur="0.5s" begin="0.54s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.41" dur="0.5s" begin="0.54s" fill="freeze"/>
     </rect>
     <rect x="464" y="126" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
@@ -278,15 +278,15 @@
     </rect>
     <rect x="494" y="126" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.50" dur="0.5s" begin="0.57s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.41" dur="0.5s" begin="0.57s" fill="freeze"/>
     </rect>
     <rect x="524" y="126" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.31" dur="0.5s" begin="0.58s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.29" dur="0.5s" begin="0.58s" fill="freeze"/>
     </rect>
     <rect x="554" y="126" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.34" dur="0.5s" begin="0.59s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.29" dur="0.5s" begin="0.59s" fill="freeze"/>
     </rect>
     <rect x="584" y="126" width="25" height="20" rx="3"
           fill="#161b22" opacity="0">
@@ -658,19 +658,19 @@
     </rect>
     <rect x="464" y="226" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.65" dur="0.5s" begin="0.76s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.72" dur="0.5s" begin="0.76s" fill="freeze"/>
     </rect>
     <rect x="494" y="226" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.43" dur="0.5s" begin="0.77s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.55" dur="0.5s" begin="0.77s" fill="freeze"/>
     </rect>
     <rect x="524" y="226" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.34" dur="0.5s" begin="0.78s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.36" dur="0.5s" begin="0.78s" fill="freeze"/>
     </rect>
     <rect x="554" y="226" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.41" dur="0.5s" begin="0.79s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="0.36" dur="0.5s" begin="0.79s" fill="freeze"/>
     </rect>
     <rect x="584" y="226" width="25" height="20" rx="3"
           fill="url(#accent)" opacity="0">
