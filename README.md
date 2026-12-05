@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./assets/header.svg?v=mx8habl8" alt="Mushfiqur Rahman — full-stack engineer" width="860" />
+<img src="./assets/header.svg?v=mxad42b1" alt="Mushfiqur Rahman — full-stack engineer" width="860" />
 
 <br/><br/>
 
-<img src="./assets/stats.svg?v=mx8habl8" alt="Commit engine — streak, longest streak, total commits, days shipped" width="860" />
+<img src="./assets/stats.svg?v=mxad42b1" alt="Commit engine — streak, longest streak, total commits, days shipped" width="860" />
 
 <br/><br/>
 
-<img src="./assets/rhythm.svg?v=mx8habl8" alt="Commits by hour of day and day of week" width="860" />
+<img src="./assets/rhythm.svg?v=mxad42b1" alt="Commits by hour of day and day of week" width="860" />
 
 <br/><br/>
 
-<img src="./assets/langs.svg?v=mx8habl8" alt="Language distribution" width="420" />
-<img src="./assets/ticker.svg?v=mx8habl8" alt="Live commit feed" width="420" />
+<img src="./assets/langs.svg?v=mxad42b1" alt="Language distribution" width="420" />
+<img src="./assets/ticker.svg?v=mxad42b1" alt="Live commit feed" width="420" />
 
 <br/><br/>
 
